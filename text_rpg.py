@@ -44,7 +44,7 @@ def gewinner(option1, option2):
 
 start_mana = 35
 
-spieler = Gegner("Spieler", 100, {"1": {"name": "Standardangriff", "schaden": 120, "gov": 10}, #gov = Gewinn oder Verlust
+spieler = Gegner("Spieler", 100, {"1": {"name": "Standardangriff", "schaden": 10, "gov": 10}, #gov = Gewinn oder Verlust
                                 "2":{"name": "Starker Angriff", "schaden": 35, "gov": -20},
                                 "3":{"name": "Heilung", "heilung": 30, "gov": -15}}, start_mana, 100)
 
